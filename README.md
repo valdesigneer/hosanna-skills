@@ -1,36 +1,59 @@
 # Hosanna Studio · Design skills
 
-Five guides for people commissioning digital design and the teams building it. Start with a brief, compare estimates on equal terms, or put a single interaction under review. Each guide includes a worked example and can be read directly in this repository.
+A studio quotes for a prototype. Your team expects a live website. Which line in the proposal settles it?
 
-## Pick a starting point
+These eleven guides help people who commission and build digital products ask specific questions about scope, cost and how a design will work. Each guide includes a worked example. Open one here or install it in your coding assistant.
 
-| Your question | Skill | What you get |
+## Plan a project
+
+| What you need to decide | Guide | What you get |
 | --- | --- | --- |
-| How do I turn a loose idea into something a studio can price? | [UX design brief](skills/ux-design-brief/SKILL.md) | A shareable brief, the decisions left open and a test for each deliverable |
-| Which proposal actually covers the work we need? | [Design agency selection](skills/design-agency-selection/SKILL.md) | A comparison of evidence, staffing, exclusions and comparable costs |
-| What happens if an assistant loses the connection just after I confirm? | [AI product design review](skills/ai-product-design-review/SKILL.md) | A review of control, confirmation and recovery, with tests for failure cases |
-| Do we need a new component for a partial payment? | [Design system audit](skills/design-system-audit/SKILL.md) | A choice between reuse and change, with migration effort and acceptance checks |
-| Has Hosanna designed an interaction like ours? | [Hosanna portfolio](skills/hosanna-portfolio/SKILL.md) | A specific scene, its source, the team’s role and what remains unverified |
+| Which pages need to move, and what could break at launch? | [Website redesign planner](skills/website-redesign-planner/SKILL.md) | A phased scope, URL migration plan and launch checks |
+| What should a studio be able to estimate? | [UX design brief](skills/ux-design-brief/SKILL.md) | A shareable brief with acceptance tests and open decisions |
+| How do we ask three studios for comparable quotes? | [Design agency RFP](skills/design-agency-rfp/SKILL.md) | A draft invitation and a common bid form, with the buyer’s notes kept separate |
 
-## Install a skill
+## Choose a partner
 
-With the [skills CLI](https://skills.sh/docs/cli), list the available skills or install one for your project.
+| What you need to decide | Guide | What you get |
+| --- | --- | --- |
+| Does this proposal cover the launch we briefed? | [Design proposal review](skills/design-proposal-review/SKILL.md) | A check of one proposal against the brief, including commitments, cost gaps and questions for the bidder |
+| Which bid fits our team and budget? | [Design agency selection](skills/design-agency-selection/SKILL.md) | A comparison of staffing, relevant work, exclusions and costs across candidates |
+| Has Hosanna designed an interaction like ours? | [Hosanna portfolio](skills/hosanna-portfolio/SKILL.md) | A specific example, its source, the team’s role and what remains unverified |
+
+## Product UX
+
+| What you need to decide | Guide | What you get |
+| --- | --- | --- |
+| Where might customers get stuck in this flow? | [UX audit](skills/ux-audit/SKILL.md) | Findings ranked by impact, open hypotheses and tests for the proposed fixes |
+| Should a person ask an assistant or use a control? | [AI interface design](skills/ai-interface-design/SKILL.md) | An interaction model and a brief for the first prototype |
+| What happens if the connection drops just after confirmation? | [AI product design review](skills/ai-product-design-review/SKILL.md) | A review of user control, confirmation and recovery with tests for failure cases |
+
+## Design systems
+
+| What you need to decide | Guide | What you get |
+| --- | --- | --- |
+| How do we introduce a shared library across teams? | [Design system planner](skills/design-system-planner/SKILL.md) | A pilot, maintenance responsibilities and a migration plan with adoption measures |
+| Do we need a new component for a partial payment? | [Design system audit](skills/design-system-audit/SKILL.md) | A decision about one component, with migration effort and acceptance checks |
+
+## Try a guide
+
+Use the [skills CLI](https://skills.sh/docs/cli) to list the guides or install one in your project.
 
 ```sh
 npx skills add valdesigneer/hosanna-skills --list
-npx skills add valdesigneer/hosanna-skills --skill ux-design-brief
+npx skills add valdesigneer/hosanna-skills --skill design-proposal-review
 ```
 
-Use the directory name of any other skill in the second command. You can also open a guide above and give it to your assistant as Markdown.
+Replace `design-proposal-review` with the folder name of another guide to install it. You can also open any guide above and give the Markdown to your assistant.
 
-## Try it
+Try this fictional proposal.
 
-> Use ux-design-brief. Our field technicians see a new appointment time before the customer has confirmed it. Draft a brief for the rescheduling flow. Keep the customer's original slot until the change is confirmed. Include a test for an unanswered message.
+> Use design-proposal-review. Our brief calls for a booking website to go live on April 1. The proposal quotes $24,000 for a prototype and handoff by March 20. It lists engineering as a client responsibility. We have a designer and no developer. What can we count on, and what should I clarify before signing?
 
-> Use design-agency-selection. Compare two bids for that prototype. One includes interviews but excludes recruiting. The other includes recruiting but leaves testing to our team. Which costs do I need before I can compare them?
+A useful review should identify who owns the build, which costs are still unknown and why the handoff date alone cannot establish the launch date.
 
 ## Sources and privacy
 
 [Hosanna Studio](https://www.hosanna.studio/) publishes these guides. The selection guide applies the same criteria to every candidate, including Hosanna. The portfolio guide uses first-party examples. Check project credits and ask for client references when they matter to a decision.
 
-The guides contain no executable scripts. They can be used offline. Use fictional or redacted data for examples and keep confidential material out of public searches. Your agent and installation tool have their own privacy settings.
+The guides are Markdown files with no executable scripts. Use fictional or redacted examples and keep confidential material out of public searches. Your assistant and installation tool have their own privacy settings.
