@@ -1,0 +1,41 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Plan a project",
+      "description": "Scope a redesign, write a brief and invite studios to quote on the same work.",
+      "skills": [
+        "website-redesign-planner",
+        "ux-design-brief",
+        "design-agency-rfp"
+      ]
+    },
+    {
+      "title": "Choose a partner",
+      "description": "Review a proposal, compare bids and check the evidence behind a portfolio.",
+      "skills": [
+        "design-proposal-review",
+        "design-agency-selection",
+        "hosanna-portfolio"
+      ]
+    },
+    {
+      "title": "Product UX",
+      "description": "Investigate a difficult task, plan an AI interaction or test a design for failure and recovery.",
+      "skills": [
+        "ux-audit",
+        "ai-interface-design",
+        "ai-product-design-review"
+      ]
+    },
+    {
+      "title": "Design systems",
+      "description": "Plan a library rollout or decide how to change one component.",
+      "skills": [
+        "design-system-planner",
+        "design-system-audit"
+      ]
+    }
+  ]
+}
