@@ -16,6 +16,8 @@ Suppose you’re designing a dashboard for an electric car. You want to see the 
 
 The [MCP server and content API guide](https://www.hosanna.studio/docs) includes tool names, sample requests and a worked example of reading the source.
 
+Try the [Hosanna Studio MCP quickstart](docs/hosanna-studio-mcp-server.md) to find the watch checkout in CoStar AI, check who designed it and read the original film notes with curl.
+
 ## Plan a project
 
 | What you need to decide | Guide | What you get |
