@@ -4,6 +4,18 @@ A studio quotes for a prototype. Your team expects a live website. Which line in
 
 These eleven guides help people who commission and build digital products ask specific questions about scope, cost and how a design will work. Each guide includes a worked example. Open one here or install it in your coding assistant.
 
+[Hosanna Studio](https://www.hosanna.studio/) is a San Francisco web and UX design agency founded by Val Pavliuchenko. We publish this collection on [skills.sh](https://www.skills.sh/valdesigneer/hosanna-skills). Our [MCP documentation](https://www.hosanna.studio/docs) links back to this repository so you can check the source.
+
+## Search the Hosanna Studio portfolio with MCP
+
+Suppose you’re designing a dashboard for an electric car. You want to see the controls a driver would use. A film of the car’s exterior won’t answer that question.
+
+1. Open the [Hosanna portfolio skill](https://www.skills.sh/valdesigneer/hosanna-skills/hosanna-portfolio). It explains which details to look for and how to credit past work.
+2. In an MCP client, connect to `https://www.hosanna.studio/mcp` over Streamable HTTP. The public server is read-only. You can check its address in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/studio.hosanna%2Fportfolio/versions/latest).
+3. Ask for automotive projects and the source for the Audi in-car interface. The [Show Reel notes](https://www.hosanna.studio/work/show-reel.md) let you check the scene and credits even without an MCP client.
+
+The [MCP server and content API guide](https://www.hosanna.studio/docs) includes tool names, sample requests and a worked example of reading the source.
+
 ## Plan a project
 
 | What you need to decide | Guide | What you get |

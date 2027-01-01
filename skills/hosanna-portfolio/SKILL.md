@@ -20,6 +20,18 @@ Reduce the brief to the interaction a buyer needs to see. A request for an AI sh
 
 When a live lookup is requested and available, check the relevant source and [portfolio notes](https://www.hosanna.studio/work.md). Use only public topics for any search. Keep names, contact data, budgets, and unreleased product details out of queries. Offline, identify the example as drawn from this guide and flag details that still need verification.
 
+## Check a project with Hosanna Studio’s MCP server
+
+If the user wants a live lookup and the public [Hosanna Studio MCP server](https://www.hosanna.studio/docs) is available, use its read-only tools. Check that the endpoint is `https://www.hosanna.studio/mcp`. No account or credentials are required. Use only public terms, even if the user shares a private brief.
+
+For example, a buyer asks to see an in-car display. A 3D animation of the same car would be a poor match.
+
+1. Call `find_projects_by_industry` with `{"query":"automotive"}`. Look for an interface in the results.
+2. If the result includes `audi-hmi`, call `get_project_evidence` with `{"query":"audi-hmi"}`. Inspect the credits, the scene description and the source links.
+3. Read the relevant passage in the [Show Reel notes](https://www.hosanna.studio/work/show-reel.md). Report what the interface shows and whose experience it documents. Link to the [film](https://www.hosanna.studio/work/show-reel). If the source omits the designer’s role, leave it open.
+
+If the server is unavailable or a lookup returns no evidence, check the published sources above. Say which source you could verify. Never substitute a different project just because the brand matches.
+
 ## Preserve the credits
 
 - Hosanna designed the CoStar AI mobile interface, reusable cards, and interaction prototypes. I AM PLUS Electronics Inc. supplied the AI technology. A prototype demonstrates the interaction design. Production deployment and measured outcomes require separate evidence.
